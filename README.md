@@ -4,14 +4,14 @@ Study for the Canadian Basic Amateur Radio Operator Certificate on Android and W
 
 ## Downloads
 
-**[Download both installers in one ZIP](https://raw.githubusercontent.com/kevb1540/UNOFFICIAL-Canadian-Amature-Radio-Operator-License-Study-App-BASIC/main/downloads/RadioStudy-Android-Windows11-ARM64-AMD64.zip)** · 6.88 MiB
+**[Download both installers in one ZIP](downloads/RadioStudy-Android-Windows11-ARM64-AMD64.zip?raw=true)** · 6.88 MiB
 
 | Platform | Installer |
 | --- | --- |
-| Android | [Signed APK 2.4.2, build 291](https://raw.githubusercontent.com/kevb1540/UNOFFICIAL-Canadian-Amature-Radio-Operator-License-Study-App-BASIC/android-updates/RadioStudy-291.apk) |
-| Windows 11 ARM64 and AMD64 | [Setup 2.4.2](https://raw.githubusercontent.com/kevb1540/UNOFFICIAL-Canadian-Amature-Radio-Operator-License-Study-App-BASIC/windows-updates/RadioStudy-Setup-2.4.2.exe) |
+| Android | [Signed APK 2.4.2, build 291](downloads/RadioStudy-Android-2.4.2.apk?raw=true) |
+| Windows 11 ARM64 and AMD64 | [Setup 2.4.2](downloads/RadioStudy-Setup-2.4.2.exe?raw=true) |
 
-Extract the ZIP before installing. On Windows, run the setup file. On Android, open the APK and choose **Update** if you already have the app. Keep the existing app installed to retain your profiles. Both apps check for optional updates when they open.
+Choose the installer for your device or extract the ZIP to get both. On Windows, run the setup file. On Android, open the APK and choose **Update** if you already have the app. Keep the existing app installed to retain your profiles. Both apps check for optional updates when they open.
 
 ## Share study progress
 
@@ -22,7 +22,7 @@ Extract the ZIP before installing. On Windows, run the setup file. On Android, o
 
 Completed chapters, submitted tests and passed lab checks sync between devices. Notes, unfinished tests and settings stay local. Keep a separate backup of your profile.
 
-[SHA-256 checksums](https://github.com/kevb1540/UNOFFICIAL-Canadian-Amature-Radio-Operator-License-Study-App-BASIC/blob/main/downloads/SHA256SUMS)
+[SHA-256 checksums](downloads/SHA256SUMS)
 
 © Kevin W. Brown 2026
 
